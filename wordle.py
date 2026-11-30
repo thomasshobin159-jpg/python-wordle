@@ -7,11 +7,11 @@ GRAY = "\033[100m\033[37m"
 RESET = "\033[0m"
 
 WORDS = [
-    "APPLE", "BRAVE", "CRANE", "DREAM", "EAGLE",
-    "FLAME", "GRAPE", "HOUSE", "INPUT", "JOKER",
-    "KNIFE", "LEMON", "MONEY", "NIGHT", "OCEAN",
-    "PIANO", "QUEEN", "RIVER", "SNAKE", "TIGER",
-    "UNITY", "VOICE", "WATER", "YOUTH", "ZEBRA"
+    "STARS", "KINGS", "SNOWY", "CAROL", "SLEIG",
+    "GIFTS", "LIGHT", "CHEER", "BELLS", "SANTA",
+    "CLAUS", "MERRY", "ANGEL", "LIGHT", "CANDY",
+    "CIDER", "ELVES", "JESUS", "MYRRH", "WHITE",
+    "CHIME", "FAIRY", "LAMBS", "MUSIC", "JOLLY"
 ]
 
 def check_guess(guess, target):
