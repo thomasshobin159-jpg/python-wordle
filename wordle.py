@@ -44,8 +44,8 @@ def play_wordle():
     target_word = random.choice(WORDS)
     attempts = 6
 
-    print("=== PYTHON WORDLE ===")
-    print("Guess the 5-letter word in 6 tries.\n")
+    print("★ ★ ★ CHRISTMAS WORDLE ★ ★ ★")
+    print("Guess the 5-letter 'Christmas-Themed' word in 6 tries.\n")
 
     for attempt in range(1, attempts + 1):
         while True:
@@ -58,11 +58,11 @@ def play_wordle():
         print(feedback + "\n")
 
         if guess == target_word:
-            print(f"Congratulations! You guessed the word in {attempt} tries.")
+            print(f"★ Congratulations! You guessed the word in {attempt} tries ★ ")
             input("\nPress Enter to exit...")
             return
 
-    print(f"Game over! The correct word was {target_word}.")
+    print(f"Game over! The correct word was ★ {target_word} ★")
     input("\nPress Enter to exit...")
     return
 
